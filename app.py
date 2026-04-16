@@ -170,15 +170,6 @@ if monetary > 50000:
 # business recomendation
 st.subheader("💡 Recommended Action")
 
-if prediction == 1:
-    st.success("Offer loyalty rewards and premium services")
-elif prediction == 3:
-    st.info("Encourage more purchases using discounts")
-elif prediction == 2:
-    st.warning("Engage customer with offers and ads")
-else:
-    st.error("Re-engage using emails and special deals")
-
 # dataset summary
 st.subheader("📊 Dataset Overview")
 
