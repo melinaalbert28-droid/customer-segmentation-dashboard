@@ -107,6 +107,23 @@ if st.button("🔍 Predict Customer Segment"):
 
     st.subheader("📈 Customer Insights")
     st.info(insight)
+    # -----------------------------
+    # Recommended Action
+    # -----------------------------
+    st.subheader("💡 Recommended Action")
+
+    if prediction == 1:
+        st.success("Offer loyalty rewards and premium services")
+
+    elif prediction == 3:
+        st.info("Encourage more purchases using discounts")
+
+    elif prediction == 2:
+        st.warning("Engage customer with offers and ads")
+
+    else:
+        st.error("Re-engage using emails and special deals")
+
 
     # -----------------------------
     # Additional Analysis
@@ -166,9 +183,6 @@ if frequency > 10:
 
 if monetary > 50000:
     st.warning("⚠️ Monetary value is very high")
-
-# business recomendation
-st.subheader("💡 Recommended Action")
 
 # dataset summary
 st.subheader("📊 Dataset Overview")
