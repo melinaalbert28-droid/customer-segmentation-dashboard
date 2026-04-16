@@ -53,6 +53,17 @@ if st.button("🔍 Predict Customer Segment"):
     new_scaled = scaler.transform(new_data)
     prediction = kmeans.predict(new_scaled)[0]
 
+    if prediction == 1:
+        result = "High Value Customer 💰"
+    elif prediction == 3:
+        result = "Regular Customer 🛍️"
+    elif prediction == 2:
+        result = "Low Spender ⚠️"
+    else:
+        result = "Inactive Customer ❌"
+
+    st.success(f"Predicted Segment: {result}")
+
     # -----------------------------
     # Segment Mapping + Insights
     # -----------------------------
