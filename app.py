@@ -110,8 +110,8 @@ if st.button("🔍 Predict Customer Segment"):
     # -----------------------------
     # Recommended Action
     # -----------------------------
+    st.write("Prediction value:", prediction)
     st.subheader("💡 Recommended Action")
-
     if prediction == 1:
         st.success("Offer loyalty rewards and premium services")
 
