@@ -109,32 +109,18 @@ if st.button("🔍 Predict Customer Segment"):
     st.info(insight)
 
     st.subheader("💡 Recommended Action")
-    st.success(action)
 
-    # -----------------------------
-    # Output Section
-    # -----------------------------
-    st.subheader("📌 Prediction Result")
-    st.success(result)
+    if prediction == 0:
+        st.success("💰 Offer loyalty rewards and premium services")
 
-    st.subheader("📈 Customer Insights")
-    st.info(insight)
-    # -----------------------------
-    # Recommended Action
-    # -----------------------------
-    st.write("Prediction value:", prediction)
-    st.subheader("💡 Recommended Action")
-    if prediction == 1:
-        st.success("Offer loyalty rewards and premium services")
-
-    elif prediction == 3:
-        st.info("Encourage more purchases using discounts")
+    elif prediction == 1:
+        st.info("🛍️ Encourage more purchases using discounts")
 
     elif prediction == 2:
-        st.warning("Engage customer with offers and ads")
+        st.warning("⚠️ Engage customer with offers and ads")
 
     else:
-        st.error("Re-engage using emails and special deals")
+        st.error("❌ Re-engage using emails and special deals")
 
 
     # -----------------------------
