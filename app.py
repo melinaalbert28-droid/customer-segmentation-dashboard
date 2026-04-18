@@ -65,39 +65,51 @@ if st.button("🔍 Predict Customer Segment"):
     st.success(f"Predicted Segment: {result}")
 
     # -----------------------------
-    # Segment Mapping + Insights
+    # Segment Mapping + Insights + Recommendation
     # -----------------------------
-    if prediction == 1:
+    st.subheader("📌 Prediction Result")
+
+    if prediction == 0:
         result = "💰 High Value Customer"
         insight = """
         ✔ Spends a lot and purchases frequently  
         ✔ Very important for business revenue  
-        👉 Strategy: Offer loyalty rewards, premium services
         """
+        action = "Offer loyalty rewards and premium services"
 
-    elif prediction == 3:
+    elif prediction == 1:
         result = "🛍️ Regular Customer"
         insight = """
         ✔ Moderate spending and engagement  
         ✔ Consistent but not top-tier  
-        👉 Strategy: Offer discounts to increase spending
         """
+        action = "Encourage more purchases using discounts"
 
     elif prediction == 2:
         result = "⚠️ Low Spender"
         insight = """
         ✔ Shops occasionally with low spending  
         ✔ Needs engagement  
-        👉 Strategy: Provide offers, bundles, promotions
         """
+        action = "Engage customer with offers and ads"
 
     else:
         result = "❌ Inactive Customer"
         insight = """
         ✔ Has not purchased in a long time  
         ✔ Risk of churn  
-        👉 Strategy: Send re-engagement emails, special offers
         """
+        action = "Re-engage using emails and special deals"
+
+
+    # Display
+    st.success(result)
+
+    st.subheader("📈 Customer Insights")
+    st.info(insight)
+
+    st.subheader("💡 Recommended Action")
+    st.success(action)
 
     # -----------------------------
     # Output Section
